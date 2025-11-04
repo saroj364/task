@@ -1,0 +1,90 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task 1", "Task 1\Task 1.csproj", "{870DBC8F-C56E-4098-81F4-19DE0A219AC5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task 2", "Task 2\Task 2.csproj", "{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task 3", "Task 3\Task 3.csproj", "{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task 4", "Task 4\Task 4.csproj", "{DA8B9103-AE9A-4139-9D00-836329C699B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task 5", "Task 5\Task 5.csproj", "{32B3A8DD-423A-468E-96FD-86398CB0AF27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Debug|x64.Build.0 = Debug|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Debug|x86.Build.0 = Debug|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Release|x64.ActiveCfg = Release|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Release|x64.Build.0 = Release|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Release|x86.ActiveCfg = Release|Any CPU
+		{870DBC8F-C56E-4098-81F4-19DE0A219AC5}.Release|x86.Build.0 = Release|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Debug|x64.Build.0 = Debug|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Debug|x86.Build.0 = Debug|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Release|x64.ActiveCfg = Release|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Release|x64.Build.0 = Release|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Release|x86.ActiveCfg = Release|Any CPU
+		{BA611EA6-AA36-47A4-BF70-E91C88A4CD8B}.Release|x86.Build.0 = Release|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Debug|x64.Build.0 = Debug|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Debug|x86.Build.0 = Debug|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Release|x64.ActiveCfg = Release|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Release|x64.Build.0 = Release|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Release|x86.ActiveCfg = Release|Any CPU
+		{6DC63251-82DC-4CF5-9427-0FC7EA786E1D}.Release|x86.Build.0 = Release|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Debug|x64.Build.0 = Debug|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Debug|x86.Build.0 = Debug|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Release|x64.ActiveCfg = Release|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Release|x64.Build.0 = Release|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Release|x86.ActiveCfg = Release|Any CPU
+		{DA8B9103-AE9A-4139-9D00-836329C699B3}.Release|x86.Build.0 = Release|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Debug|x64.Build.0 = Debug|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Debug|x86.Build.0 = Debug|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Release|x64.ActiveCfg = Release|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Release|x64.Build.0 = Release|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Release|x86.ActiveCfg = Release|Any CPU
+		{32B3A8DD-423A-468E-96FD-86398CB0AF27}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

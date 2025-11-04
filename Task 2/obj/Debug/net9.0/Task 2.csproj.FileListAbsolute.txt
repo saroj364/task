@@ -1,0 +1,5 @@
+C:\Users\Acer\Desktop\WORKSHOP 2\Task 1\Task 2\obj\Debug\net9.0\Task 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Desktop\WORKSHOP 2\Task 1\Task 2\obj\Debug\net9.0\Task 2.AssemblyInfoInputs.cache
+C:\Users\Acer\Desktop\WORKSHOP 2\Task 1\Task 2\obj\Debug\net9.0\Task 2.AssemblyInfo.cs
+C:\Users\Acer\Desktop\WORKSHOP 2\Task 1\Task 2\obj\Debug\net9.0\Task 2.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\WORKSHOP 2\Task 1\Task 2\obj\Debug\net9.0\Task 2.sourcelink.json
